@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: skyblue; /* Matching the blue in your image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.title {
+    color: #2b5297;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: #2b5297;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #1e3a6d;
+}
+
+.toggle-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.toggle-text span {
+    color: #2b5297;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+}
+/* ... keep your existing CSS and add/update this ... */
+
+.container {
+    width: 90%; /* Responsive width */
+    max-width: 400px;
+    margin: auto;
+}
+
+/* Responsive Media Query */
+@media (max-width: 480px) {
+    .form-card {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .title {
+        font-size: 22px;
+    }
+    
+    input, select, .btn-primary {
+        padding: 15px; /* Larger touch targets for fingers */
+    }
+}
